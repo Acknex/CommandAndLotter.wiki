@@ -14,7 +14,6 @@ B = Höhendaten der Karte
 | `80` | Lava                             |
 | `C0` | Löcher                           |
 | `20` | Straße                           |
-| `10` | "Vegetation"                     |
 
 Eine der objektiv (!) besten Maps: Tournament Desert von C&C Generals:
 
