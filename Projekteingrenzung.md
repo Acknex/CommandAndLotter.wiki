@@ -4,6 +4,7 @@ Command and Lotter 2019
 Echtzeitstrategie Symetrisch
 -> Guardian-Turm vs Lotti-Turm
 -> Schere-Stein-Papier oder Schere-Stein-Papier-Brunnen oder Schere-Stein-Papier-Echse-Spock
+  - Einheitenverhalten: (Robert)
   - Einheiten:
     . Infanterie
     . Raketenwerfer
