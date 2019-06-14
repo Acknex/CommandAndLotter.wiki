@@ -7,3 +7,4 @@
 - KEINE relativen Pfade, funktionieren nicht mit WRS.
 - KEIN pan_create("bmap=..."), funktioniert nicht mit WRS.
 - alle Pfade müssen in der main.wdl definiert werden.
+- alles, was nicht in die WRS gepackt werden soll (z.B. alles was mit media_... oder Winapi genutzt wird) kommt in den Ordner "media". Und dort kommt auch nichts anderes rein
