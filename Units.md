@@ -8,7 +8,7 @@ Altbewährtes grundlegendes RTS Unit Setup:
 Liste von Modellen (eines als Zusatz)
 - cEselslerche.mdl
 - enemy_eye.mdl
-- hex_01.mdl
+(- hex_01.mdl )
 - sphere_of_death.mdl
 - sputnik.mdl
 - whiskas.mdl
