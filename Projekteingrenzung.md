@@ -59,6 +59,6 @@ Credits
 Ideen:
 
 Gebäude:
-. Eselslerchenfarm
-. Totenkopfsargstation
-. Sputnikfarbik
+- Eselslerchenfarm
+- Totenkopfsargstation
+- Sputnikfarbik
