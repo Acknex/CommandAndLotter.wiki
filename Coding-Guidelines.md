@@ -4,3 +4,6 @@
 - Header benötigen einen Include-Guard
 - `#defines` werden IN GROẞBUCHSTABEN geschrieben
 - Empfehlung: Funktionsnamen und Variablennamen in `snake_case` 
+- KEINE relativen Pfade, funktionieren nicht mit WRS.
+- KEIN pan_create("bmap=..."), funktioniert nicht mit WRS.
+- alle Pfade müssen in der main.wdl definiert werden.
