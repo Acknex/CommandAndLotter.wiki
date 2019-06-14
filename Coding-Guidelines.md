@@ -14,3 +14,17 @@
   - `void module_update()`: Wird pro Frame aufgerufen
   - `bool module_is_done()`: Wenn `true` zurückgegeben wird, wird das Modul beendet
   - `void module_close()`: Modul wird "entladen" und das Framework wechselt zu einem anderen Modul
+
+
+
+Beispiel zum Loopen über Entities:
+```c
+void rotary_update()
+{
+  ENTITY * ent;
+  SUBSYSTEM_LOOP(ent, SUBSYSTEM_ROTARY)
+  {
+    ent->pan += time_step;
+  }
+}
+```
