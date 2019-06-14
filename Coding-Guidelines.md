@@ -1,0 +1,6 @@
+- Jede Datei braucht sowohl Source(`.c`)- als auch Header-File(`.h`)
+  - Der Header exponiert nur die externen Funktionen
+- Die C-Dateien werden am Ende der `main.c` inkludiert, Header nur dort, wo sie gebraucht werden
+- Header benötigen einen Include-Guard
+- `#defines` werden IN GROẞBUCHSTABEN geschrieben
+- Empfehlung: Funktionsnamen und Variablennamen in `snake_case` 
