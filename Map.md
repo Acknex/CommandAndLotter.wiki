@@ -1,7 +1,9 @@
 # Color Coding der Map
 
 R = Art des Terrain-Tile
+
 G = Vegetations-Stärke
+
 B = Höhendaten der Karte
 
 | R    | Feld-Typ                         | 
