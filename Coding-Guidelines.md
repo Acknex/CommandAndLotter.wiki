@@ -13,4 +13,4 @@
   - `void module_enter()`: Modul wird hiermit gestartet
   - `void module_update()`: Wird pro Frame aufgerufen
   - `bool module_is_done()`: Wenn `true` zurückgegeben wird, wird das Modul beendet
-  - `void module_leave()`: Modul wird "entladen" und das Framework wechselt zu einem anderen Modul
+  - `void module_close()`: Modul wird "entladen" und das Framework wechselt zu einem anderen Modul
