@@ -1,3 +1,17 @@
+# Color Coding der Map
+
+R = Art des Terrain-Tile
+G = Vegetations-Stärke
+B = Höhendaten der Karte
+
+| R    | Feld-Typ                         | 
+|------|----------------------------------|
+| `FF` | Standard-Boden                   |
+| `00` | Land-Barriere                    |
+| `40` | Wasser                           |
+| `80` | Lava                             |
+| `C0` | Löcher                           |
+
 Eine der objektiv (!) besten Maps: Tournament Desert von C&C Generals:
 
 ![](https://media.moddb.com/images/downloads/1/16/15008/TournDesert.jpg)
