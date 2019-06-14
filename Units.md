@@ -6,9 +6,9 @@ Altbewährtes grundlegendes RTS Unit Setup:
 4) Panzer, schwach gegen Infanterie, stark gegen Fahrzeuge (beinhaltet Panzer)
 
 Liste von Modellen (eines als Zusatz)
-cEselslerche.mdl
-enemy_eye.mdl
-hex_01.mdl
-sphere_of_death.mdl
-sputnik.mdl
-whiskas.mdl
+- cEselslerche.mdl
+- enemy_eye.mdl
+- hex_01.mdl
+- sphere_of_death.mdl
+- sputnik.mdl
+- whiskas.mdl
