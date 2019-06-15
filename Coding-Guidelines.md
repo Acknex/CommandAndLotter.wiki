@@ -17,7 +17,7 @@
 
 
 
-Beispiel zum Loopen über Entities:
+## Beispiel zum Loopen über Entities:
 ```c
 void rotary_update()
 {
@@ -26,5 +26,22 @@ void rotary_update()
   {
     ent->pan += time_step;
   }
+}
+```
+
+## Neue Entity anlegen und mit Subsystem registrieren
+```c
+void rotary_make()
+{
+  ENTITY * ent = ent_create(…);
+  framework_setup(ent, SUBSYSTEM_ROTARY); // registrieren
+}
+```
+
+## Entity löschen
+```c
+void rotary_kill(ENTITY * ent)
+{
+  framework_remove(ent);
 }
 ```
